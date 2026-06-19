@@ -21,9 +21,26 @@ def validar_duracion(duración):
         return False
 
 def imprimir_cancion(cancion):
-    cancion = {
-        "titulo": (cancion("titulo")),
-        "artista": (cancion("titulo")),            
-        "duracion": (cancion("titulo")),
-        "favorito": (es_favorita("titulo"))
-    }
+    es_favorita = "si" if cancion["favorita"]== True else "no"
+    print (f'''
+        "titulo" : {cancion["titulo"]}
+        "artista" : {cancion["artista"]}
+        "duracion" : {cancion["duracion"]}
+        "favorito" : {es_favorita["favorita"]}
+        ''')
+    
+def agregar_cancion():
+
+    titulo = str(input("ingrese titulo")).strip()
+    while not validar_texto_vacio(titulo):
+        titulo = str(input("ingrese titulo")).strip()
+
+    artista = str(input("ingrese artista: ")).strip()
+    while not validar_texto_vacio(artista):
+        artista = str(input("ingrese artista: ")).strip()
+    
+    duracion = int(input("ingrese la duracion: "))
+    try 
+
+def mostrar_duracion():
+    
