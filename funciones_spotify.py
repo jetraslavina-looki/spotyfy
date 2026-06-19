@@ -13,8 +13,6 @@ def validar_texto_vacio (texto):
     
     return True
 
-print ( validar_duracion )
-
 def validar_duracion(duración):
     if duración > 0:
         return True
@@ -24,8 +22,8 @@ def validar_duracion(duración):
 
 def imprimir_cancion(cancion):
     cancion = {
-        "titulo": (cancion("titulo"))
-        "artista": (cancion("titulo"))            
-        "duracion": (cancion("titulo"))
+        "titulo": (cancion("titulo")),
+        "artista": (cancion("titulo")),            
+        "duracion": (cancion("titulo")),
         "favorito": (es_favorita("titulo"))
     }
